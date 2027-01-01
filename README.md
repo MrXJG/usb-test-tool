@@ -18,7 +18,7 @@
 ### 1. 下载脚本
 
 ```bash
-curl -O https://raw.githubusercontent.com/MrXJG/usb-test-tool/main/usb_test.sh
+curl -O https://raw.githubusercontent.com/MrXJG/usb-test-tool/master/usb_test.sh
 chmod +x usb_test.sh
 ```
 
